@@ -1,0 +1,1 @@
+I chose blue and gray colors to keep my website simple and easy to read. I used separate sections to organize my information and projects. I also added pictures to make the website more interesting. One problem I fixed was the image layout on smaller screens by using CSS media queries.
